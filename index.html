@@ -9,7 +9,7 @@
 <link rel="alternate" hreflang="en" href="https://ragsoluciones.vercel.app/?lang=en">
 <link rel="alternate" hreflang="es" href="https://ragsoluciones.vercel.app/?lang=es">
 <link rel="alternate" hreflang="x-default" href="https://ragsoluciones.vercel.app/">
-<meta name="theme-color" content="#244A3B">
+<meta name="theme-color" content="#1E4B8F">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="es_CR">
@@ -22,7 +22,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://ragsoluciones.vercel.app/og.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23244A3B'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='28' text-anchor='middle' fill='%23F7F4ED'%3ER%3C/text%3E%3Crect x='16' y='48' width='32' height='4' rx='2' fill='%23D8A18B'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231E4B8F'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='28' text-anchor='middle' fill='%23F7F4ED'%3ER%3C/text%3E%3Crect x='16' y='48' width='32' height='4' rx='2' fill='%23D8A18B'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap">
@@ -38,9 +38,9 @@ document.documentElement.classList.add('js');
 <style>
 /* ===== Tokens ===== */
 :root{
-  --crema:#F7F4ED; --crema-2:#EFEADF; --verde:#244A3B; --verde-2:#1B382D;
-  --terracota:#D8A18B; --terracota-fuerte:#A65A3F; --blanco:#FFFFFF;
-  --tinta:#1A1A1A; --gris:#4A4A45; --linea:#D9D2C3;
+  --crema:#FFFFFF; --crema-2:#EEF3FA; --verde:#1E4B8F; --verde-2:#133466;
+  --terracota:#F6C343; --terracota-fuerte:#8A5A00; --blanco:#FFFFFF;
+  --tinta:#1A1A1A; --gris:#4A5361; --linea:#D5DEEA;
   /* espaciado */
   --s-25:2px; --s-50:4px; --s-75:8px; --s-100:12px; --s-200:16px; --s-300:24px;
   --s-400:32px; --s-500:40px; --s-600:48px; --s-700:64px; --s-800:80px; --s-900:96px;
@@ -101,13 +101,13 @@ svg.ico{width:1em;height:1em;flex:none;fill:currentColor}
 .btn-verde{background:var(--verde);color:var(--blanco)}
 .btn-verde:hover{background:var(--verde-2);color:var(--blanco)}
 .btn-terracota{background:var(--terracota);color:var(--tinta)}
-.btn-terracota:hover{background:#E3B4A1;color:var(--tinta)}
+.btn-terracota:hover{background:#FFD66B;color:var(--tinta)}
 .btn-crema{background:var(--crema);color:var(--verde-2)}
 .btn-crema:hover{background:var(--blanco);color:var(--verde-2)}
 
 /* ===== Navegación flotante ===== */
 .barra-nav{position:sticky;top:var(--s-100);z-index:40;display:flex;justify-content:center;padding:0 var(--s-200);margin-top:var(--s-100)}
-.nav-caja{display:flex;align-items:center;gap:var(--s-300);padding:var(--s-75) var(--s-75) var(--s-75) var(--s-200);background:rgba(247,244,237,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--linea);border-radius:var(--r-2xl);max-width:100%}
+.nav-caja{display:flex;align-items:center;gap:var(--s-300);padding:var(--s-75) var(--s-75) var(--s-75) var(--s-200);background:rgba(255,255,255,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--linea);border-radius:var(--r-2xl);max-width:100%}
 .logo{display:flex;align-items:baseline;text-decoration:none;color:var(--verde);font-size:24px;line-height:32px;font-weight:700;font-stretch:78%;white-space:nowrap}
 .logo b{position:relative;font-weight:700}
 .logo b::after{content:"";position:absolute;left:0;right:0;bottom:var(--s-25);height:var(--s-50);border-radius:var(--r-sm);background:var(--terracota)}
@@ -123,7 +123,7 @@ svg.ico{width:1em;height:1em;flex:none;fill:currentColor}
 .toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
 .toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
 .toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
-.panel{position:fixed;inset:0;z-index:35;background:rgba(247,244,237,.94);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);padding:var(--s-900) var(--s-300) var(--s-600);display:flex;flex-direction:column;gap:var(--s-200);opacity:0;visibility:hidden;transition:opacity 300ms var(--curva),visibility 0s 300ms}
+.panel{position:fixed;inset:0;z-index:35;background:rgba(255,255,255,.94);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);padding:var(--s-900) var(--s-300) var(--s-600);display:flex;flex-direction:column;gap:var(--s-200);opacity:0;visibility:hidden;transition:opacity 300ms var(--curva),visibility 0s 300ms}
 .panel.abierto{opacity:1;visibility:visible;transition:opacity 300ms var(--curva)}
 .panel a{text-decoration:none;color:var(--verde);opacity:0;transform:translateY(var(--s-300))}
 .panel.abierto a{opacity:1;transform:none;transition:opacity 500ms var(--curva),transform 500ms var(--curva)}
@@ -216,16 +216,16 @@ section{padding:var(--s-900) 0}
 /* ===== Portafolio ===== */
 .portafolio{background:var(--verde);color:var(--crema)}
 .portafolio .cabecera h2{color:var(--crema)}
-.portafolio .cabecera p{color:#DCE5DF}
-.proyecto{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s-600);align-items:center;padding:var(--s-600) 0;border-top:1px solid rgba(247,244,237,.25)}
+.portafolio .cabecera p{color:#D6E2F3}
+.proyecto{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s-600);align-items:center;padding:var(--s-600) 0;border-top:1px solid rgba(255,255,255,.25)}
 .proyecto:nth-of-type(even) .vista{order:2}
 .proyecto .tipo{color:var(--terracota)}
 .proyecto h3{margin-top:var(--s-75);color:var(--blanco)}
-.proyecto .rubro{margin-top:var(--s-50);color:#DCE5DF}
+.proyecto .rubro{margin-top:var(--s-50);color:#D6E2F3}
 .proyecto .reto{margin-top:var(--s-200);color:var(--crema)}
 .proyecto .reto b{color:var(--terracota);font-weight:600}
 .chips{list-style:none;margin:var(--s-200) 0 var(--s-300);padding:0;display:flex;flex-wrap:wrap;gap:var(--s-75)}
-.chips li{max-width:100%;padding:var(--s-50) var(--s-100);border:1px solid rgba(247,244,237,.55);border-radius:var(--r-full);color:var(--crema)}
+.chips li{max-width:100%;padding:var(--s-50) var(--s-100);border:1px solid rgba(255,255,255,.55);border-radius:var(--r-full);color:var(--crema)}
 @media (max-width:860px){.proyecto{grid-template-columns:1fr;gap:var(--s-300)}.proyecto:nth-of-type(even) .vista{order:0}}
 /* Ventanas ilustradas */
 .vista{display:block;text-decoration:none;color:inherit;transform:rotate(-1deg);transition:transform 500ms var(--curva)}
@@ -233,7 +233,7 @@ section{padding:var(--s-900) 0}
 a.vista:hover{transform:rotate(0) translateY(-4px)}
 .ventana{background:var(--crema);border-radius:var(--r-xl);overflow:hidden;box-shadow:0 16px 0 -8px rgba(0,0,0,.2)}
 .ventana .barra{display:flex;align-items:center;gap:var(--s-75);padding:var(--s-100) var(--s-200);background:var(--crema-2);border-bottom:1px solid var(--linea)}
-.ventana .barra i{width:12px;height:12px;border-radius:var(--r-full);background:#CFC6B3}
+.ventana .barra i{width:12px;height:12px;border-radius:var(--r-full);background:#C7D3E6}
 .ventana .barra .url{margin-left:var(--s-75);flex:1;color:var(--gris);background:var(--blanco);border-radius:var(--r-md);padding:var(--s-50) var(--s-100);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ventana .lienzo{padding:var(--s-300);min-height:280px;color:var(--tinta)}
 .caja{background:var(--blanco);border:1px solid var(--linea);border-radius:var(--r-lg)}
@@ -328,11 +328,11 @@ a.vista:hover{transform:rotate(0) translateY(-4px)}
 @media (max-width:860px){.contacto .wrap{grid-template-columns:1fr;gap:var(--s-500)}.form-wa{box-shadow:6px 6px 0 var(--verde);padding:var(--s-300) var(--s-200)}}
 
 /* ===== Pie ===== */
-footer{background:var(--verde-2);color:#C9D6CE;padding:var(--s-400) 0}
+footer{background:var(--verde-2);color:#C3D2E8;padding:var(--s-400) 0}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s-100)}
 footer a{color:var(--crema)}
 footer a:hover{color:var(--terracota)}
-footer .privacidad{flex-basis:100%;margin-top:var(--s-200);padding-top:var(--s-200);border-top:1px solid rgba(247,244,237,.2);max-width:760px}
+footer .privacidad{flex-basis:100%;margin-top:var(--s-200);padding-top:var(--s-200);border-top:1px solid rgba(255,255,255,.2);max-width:760px}
 
 /* ===== WhatsApp flotante ===== */
 .flotante{position:fixed;right:var(--s-200);bottom:var(--s-200);z-index:30;width:56px;height:56px;border-radius:var(--r-full);background:#1E7A36;color:var(--blanco);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 16px rgba(0,0,0,.25);transition:transform 300ms var(--curva),background-color 300ms var(--curva)}
@@ -361,7 +361,7 @@ footer .privacidad{flex-basis:100%;margin-top:var(--s-200);padding-top:var(--s-2
 .dolor-item:hover{border-color:var(--verde)}
 .dolor-item:active{transform:scale(.99)}
 .caja-check{flex:none;width:24px;height:24px;margin-top:2px;border:2px solid var(--verde);border-radius:var(--r-sm);background:var(--blanco);position:relative;transition:background-color 300ms var(--curva)}
-.dolor-item[aria-pressed="true"]{border-color:var(--verde);background:#E7EFE9}
+.dolor-item[aria-pressed="true"]{border-color:var(--verde);background:#EAF1FB}
 .dolor-item[aria-pressed="true"] .caja-check{background:var(--verde)}
 .dolor-item[aria-pressed="true"] .caja-check::after{content:"";position:absolute;left:7px;top:2px;width:6px;height:12px;border-right:3px solid var(--blanco);border-bottom:3px solid var(--blanco);transform:rotate(45deg)}
 .dolor-accion{margin-top:var(--s-400);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s-200) var(--s-300);padding:var(--s-300);border-radius:var(--r-lg);background:var(--crema-2)}
@@ -400,6 +400,39 @@ footer .privacidad{flex-basis:100%;margin-top:var(--s-200);padding-top:var(--s-2
 .idioma button[aria-pressed="true"]{background:var(--verde);color:var(--blanco)}
 @media (max-width:1000px){.nav-caja{gap:var(--s-75)}.nav-caja .idioma{margin-left:auto}}
 @media (max-width:420px){.nav-caja{padding-left:var(--s-100)}.logo{font-size:20px;line-height:28px}.idioma button{min-width:36px;padding:0 var(--s-50)}}
+/* portfolio mockups */
+.dl-hero{background:linear-gradient(135deg,#F6C343,#F9D97A);border-radius:var(--r-lg);padding:var(--s-200);display:flex;flex-direction:column;gap:var(--s-50);margin-bottom:var(--s-150,12px)}
+.dl-hero b{color:#3B2A0A;font-stretch:85%}
+.dl-hero span{color:#5C4A1F}
+.dl-prog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s-75);margin:var(--s-150,12px) 0}
+.dl-prog .caja{padding:var(--s-100) var(--s-50);text-align:center}
+.dl-prog i{display:block;width:36px;height:36px;margin:0 auto var(--s-50);border-radius:50%}
+.dl-prog .d1{background:#E8A0A0}.dl-prog .d2{background:#9CC59A}.dl-prog .d3{background:#8FB4E3}
+.dl-cta{display:flex;justify-content:space-between;align-items:center;gap:var(--s-75)}
+.dl-cta span{color:var(--gris)}
+.dl-cta em{font-style:normal;background:#1E7A36;color:#fff;padding:var(--s-50) var(--s-100);border-radius:var(--r-full)}
+.pc-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--s-200)}
+.pc-head b{color:#1E7A36}
+.pc-head span{background:var(--hv);border:2px solid var(--tinta);padding:var(--s-25,2px) var(--s-100);border-radius:var(--r-full)}
+.pc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s-75);margin-bottom:var(--s-200)}
+.pc-grid .caja{padding:var(--s-100) var(--s-50);text-align:center}
+.pc-grid i{display:block;width:32px;height:32px;margin:0 auto var(--s-50);border-radius:50%}
+.pc-grid .p1{background:#E8503A}.pc-grid .p2{background:#4E9A3A}.pc-grid .p3{background:#F3E3C3;box-shadow:inset 0 0 0 2px #D9C49A}.pc-grid .p4{background:#F6D45A}
+.pc-pedido{display:flex;justify-content:space-between;align-items:center;padding:var(--s-100);gap:var(--s-75)}
+.pc-pedido em{font-style:normal;background:var(--verde);color:#fff;padding:var(--s-50) var(--s-100);border-radius:var(--r-full)}
+@media (max-width:480px){.pc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cr-head{display:flex;justify-content:space-between;align-items:center;gap:var(--s-75);margin-bottom:var(--s-200)}
+.cr-head b{color:#8A3D6B}
+.cr-head span{background:#8A3D6B;color:#fff;padding:var(--s-50) var(--s-100);border-radius:var(--r-full)}
+.cr-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s-100)}
+.cr-item{padding:var(--s-100);display:flex;flex-direction:column;gap:var(--s-50)}
+.cr-item i{display:block;height:84px;border-radius:var(--r-md)}
+.cr-item .y1{background:radial-gradient(circle at 50% 55%,#E9A8C4 0 30%,#F7E3EC 31%)}
+.cr-item .y2{background:radial-gradient(circle at 50% 55%,#9CC9B8 0 30%,#E4F2EC 31%)}
+.cr-item .y3{background:radial-gradient(circle at 50% 55%,#F2C46D 0 30%,#FBF0D8 31%)}
+.cr-item em{font-style:normal;text-align:center;background:var(--hv);border:1px solid var(--tinta);border-radius:var(--r-full);padding:2px 0}
+@media (max-width:480px){.cr-item i{height:56px}.cr-item em{font-size:11px}}
+
 </style>
 </head>
 <body>
@@ -447,16 +480,16 @@ footer .privacidad{flex-basis:100%;margin-top:var(--s-200);padding-top:var(--s-2
 <!-- ================= HERO ================= -->
 <section class="hero" id="home">
   <div class="fondo" aria-hidden="true">
-    <svg viewBox="0 0 300 300" style="right:-64px;top:48px;width:416px;opacity:.09" fill="none" stroke="#244A3B" stroke-linecap="round">
+    <svg viewBox="0 0 300 300" style="right:-64px;top:48px;width:416px;opacity:.09" fill="none" stroke="#1E4B8F" stroke-linecap="round">
       <g transform="translate(150 150)">
         <circle r="128" stroke-width="4"/><circle r="112" stroke-width="2" stroke-dasharray="1 11"/>
         <line x1="0" y1="-112" x2="0" y2="-94" stroke-width="5"/><line x1="112" y1="0" x2="94" y2="0" stroke-width="5"/>
         <line x1="0" y1="112" x2="0" y2="94" stroke-width="5"/><line x1="-112" y1="0" x2="-94" y2="0" stroke-width="5"/>
         <line x1="0" y1="0" x2="-56" y2="-34" stroke-width="9"/><line x1="0" y1="0" x2="52" y2="-78" stroke-width="6"/>
-        <circle r="8" fill="#244A3B" stroke="none"/>
+        <circle r="8" fill="#1E4B8F" stroke="none"/>
       </g>
     </svg>
-    <svg viewBox="0 0 180 140" style="right:34%;bottom:24px;width:192px;opacity:.08" fill="none" stroke="#244A3B" stroke-linecap="round" stroke-width="4">
+    <svg viewBox="0 0 180 140" style="right:34%;bottom:24px;width:192px;opacity:.08" fill="none" stroke="#1E4B8F" stroke-linecap="round" stroke-width="4">
       <line x1="4" y1="132" x2="176" y2="132"/>
       <rect x="14" y="12" width="26" height="120"/><rect x="54" y="38" width="26" height="94"/>
       <rect x="94" y="72" width="26" height="60"/><rect x="134" y="98" width="26" height="34"/>
@@ -465,7 +498,7 @@ footer .privacidad{flex-basis:100%;margin-top:var(--s-200);padding-top:var(--s-2
   </div>
   <div class="wrap">
     <div>
-      <h1 class="heading-1">You started a business to do the work. <span class="subraya">Not the paperwork.<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M6 16 C 70 6, 170 3, 294 11" fill="none" stroke="#D8A18B" stroke-width="9" stroke-linecap="round"/></svg></span></h1>
+      <h1 class="heading-1">You started a business to do the work. <span class="subraya">Not the paperwork.<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M6 16 C 70 6, 170 3, 294 11" fill="none" stroke="#F6C343" stroke-width="9" stroke-linecap="round"/></svg></span></h1>
       <p class="lead">I build simple tools that take the busywork off your plate: a website that brings in calls, quotes and invoices that fill themselves in, and schedules that don't fall apart.</p>
       <div class="accion">
         <a class="btn btn-verde button-md js-agendar" href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg>Book a free call</a>
@@ -593,86 +626,53 @@ footer .privacidad{flex-basis:100%;margin-top:var(--s-200);padding-top:var(--s-2
   <div class="wrap">
     <div class="cabecera reveal">
       <h2 class="heading-2">Real projects for real businesses</h2>
-      <p class="title-2">Each one started with a task that was costing someone time. Open them and try them.</p>
+      <p class="title-2">A school, a delivery business and an online store. Open them and try them.</p>
     </div>
     <article class="proyecto reveal">
-      <a class="vista" href="https://alcaravea.vercel.app/" target="_blank" rel="noopener" aria-label="Open the Alcaravea site in a new tab">
+      <a class="vista" href="https://dientedeleon.vercel.app/" target="_blank" rel="noopener" aria-label="Open the Diente de León site in a new tab">
         <div class="ventana" aria-hidden="true">
-          <div class="barra"><i></i><i></i><i></i><span class="url caption-4">alcaravea.vercel.app</span></div>
+          <div class="barra"><i></i><i></i><i></i><span class="url caption-4">dientedeleon.vercel.app</span></div>
           <div class="lienzo">
-            <div class="al-head"><b class="heading-6">This week's menu</b><span class="caption-3">Order by Sunday</span></div>
-            <div class="al-dias caption-3"><div class="caja">MON<i></i></div><div class="caja">TUE<i></i></div><div class="caja">WED<i></i></div><div class="caja">THU<i></i></div><div class="caja">FRI<i></i></div></div>
-            <div class="al-form caja">
-              <div class="fila"><span></span><span></span></div>
-              <div class="fila"><span></span></div>
-              <div class="total body-4">Order total <em class="caption-3">Confirm on WhatsApp</em></div>
-            </div>
+            <div class="dl-hero"><b class="heading-6">Aprender con la cabeza, el corazón y las manos</b><span class="caption-4">Waldorf · Heredia, Costa Rica</span></div>
+            <div class="dl-prog caption-3"><div class="caja"><i class="d1"></i>Kinder</div><div class="caja"><i class="d2"></i>Preescolar</div><div class="caja"><i class="d3"></i>Primaria</div></div>
+            <div class="dl-cta caption-3"><span>Galería</span><em>Agendar visita por WhatsApp</em></div>
           </div>
         </div>
       </a>
       <div>
-        <p class="tipo title-2">Landing page + order automation</p>
-        <h3 class="heading-3">Alcaravea</h3>
-        <p class="rubro body-3">Weekly meal catering</p>
-        <p class="reto title-2"><b>The problem:</b> orders came in through scattered messages and had to be added up by hand. <b>The solution:</b> a page with the weekly menu, meal plans and an order form that calculates the total and saves every order.</p>
-        <ul class="chips caption-1"><li>Weekly menu</li><li>Plans and prices</li><li>Live order total</li><li>Orders saved to Google Sheets</li><li>WhatsApp confirmation</li></ul>
-        <a class="btn btn-terracota button-md" href="https://alcaravea.vercel.app/" target="_blank" rel="noopener">View the site<svg class="ico" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+        <p class="tipo title-2">Website redesign</p>
+        <h3 class="heading-3">Diente de León</h3>
+        <p class="rubro body-3">Waldorf school, Heredia, Costa Rica</p>
+        <p class="reto title-2"><b>The problem:</b> families couldn't quickly understand what makes the school different or how to visit. <b>The solution:</b> a new site that explains the Waldorf approach in plain words, shows each program and puts a one-tap WhatsApp button to book a visit on every page.</p>
+        <ul class="chips caption-1"><li>Full redesign</li><li>Phone-first</li><li>Programs and philosophy</li><li>Photo gallery</li><li>Book a visit on WhatsApp</li></ul>
+        <a class="btn btn-terracota button-md" href="https://dientedeleon.vercel.app/" target="_blank" rel="noopener">View the site<svg class="ico" aria-hidden="true"><use href="#i-flecha"/></svg></a>
       </div>
     </article>
 
+
     <article class="proyecto reveal">
-      <a class="vista" href="https://profresco.vercel.app/" target="_blank" rel="noopener" aria-label="Open the ProFresco site in a new tab">
+      <a class="vista" href="https://profrescocr.vercel.app/" target="_blank" rel="noopener" aria-label="Open the ProFresco site in a new tab">
         <div class="ventana" aria-hidden="true">
-          <div class="barra"><i></i><i></i><i></i><span class="url caption-4">profresco.vercel.app</span></div>
+          <div class="barra"><i></i><i></i><i></i><span class="url caption-4">profrescocr.vercel.app</span></div>
           <div class="lienzo">
-            <div class="pf">
-              <div class="pf-side caption-3"><span class="on">Orders</span><span>Inventory</span><span>Customers</span><span>History</span></div>
-              <div>
-                <div class="pf-kpis"><div class="caja"><small class="caption-5">Today</small><b class="caption-3">Orders</b></div><div class="caja"><small class="caption-5">Stock</small><b class="caption-3">Products</b></div><div class="caja"><small class="caption-5">List</small><b class="caption-3">Customers</b></div></div>
-                <div class="pf-tabla caja caption-4">
-                  <div class="caption-3"><span>Customer</span><span>Delivery</span><span>Status</span></div>
-                  <div><span>Order 1</span><span>Tuesday</span><em class="ok caption-3">Ready</em></div>
-                  <div><span>Order 2</span><span>Tuesday</span><em class="pen caption-3">Pending</em></div>
-                  <div><span>Order 3</span><span>Thursday</span><em class="pen caption-3">Pending</em></div>
-                </div>
-              </div>
+            <div class="pc-head"><b class="heading-6">ProFresco</b><span class="caption-3">Hacer mi pedido</span></div>
+            <div class="pc-grid caption-3">
+              <div class="caja"><i class="p1"></i>Frutas</div><div class="caja"><i class="p2"></i>Verduras</div><div class="caja"><i class="p3"></i>Huevos</div><div class="caja"><i class="p4"></i>Quesos</div>
             </div>
+            <div class="pc-pedido caja caption-3"><span>Delivery: Thursday</span><em>Repeat last order</em></div>
           </div>
         </div>
       </a>
       <div>
-        <p class="tipo title-2">Landing page + internal order system</p>
+        <p class="tipo title-2">Website + online ordering</p>
         <h3 class="heading-3">ProFresco</h3>
-        <p class="rubro body-3">Fresh produce delivery</p>
-        <p class="reto title-2"><b>The problem:</b> orders, inventory and customers were tracked in different places. <b>The solution:</b> a bilingual site where customers place orders, and an internal dashboard where the business sees inventory, order history and customers in one database.</p>
-        <ul class="chips caption-1"><li>Spanish / English</li><li>Order form</li><li>Internal inventory</li><li>Order history</li><li>Customer database</li></ul>
-        <a class="btn btn-terracota button-md" href="https://profresco.vercel.app/" target="_blank" rel="noopener">View the site<svg class="ico" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+        <p class="rubro body-3">Fresh produce delivery for homes and restaurants</p>
+        <p class="reto title-2"><b>The problem:</b> orders came in through scattered WhatsApp messages and had to be typed up by hand. <b>The solution:</b> a site where customers create an account, pick products from a full catalog, choose a delivery date and repeat past orders in one tap.</p>
+        <ul class="chips caption-1"><li>Customer accounts</li><li>Product catalog</li><li>Online orders with delivery date</li><li>Repeat past orders</li><li>Business pricing</li></ul>
+        <a class="btn btn-terracota button-md" href="https://profrescocr.vercel.app/" target="_blank" rel="noopener">View the site<svg class="ico" aria-hidden="true"><use href="#i-flecha"/></svg></a>
       </div>
     </article>
 
-    <article class="proyecto reveal">
-      <a class="vista" href="https://www.getvindicate.com" target="_blank" rel="noopener" aria-label="Open the Vindicate site in a new tab">
-        <div class="ventana" aria-hidden="true">
-          <div class="barra"><i></i><i></i><i></i><span class="url caption-4">getvindicate.com</span></div>
-          <div class="lienzo">
-            <div class="vd-q body-4">What does the law say about this case? <em class="caption-3">Search</em></div>
-            <div class="vd-a caja">
-              <div class="lin"></div><div class="lin"></div><div class="lin c"></div>
-              <div class="vd-cit caption-3"><span>Act, sec. 12</span><span>Regulation, §4</span><span>State rule</span></div>
-            </div>
-            <div class="vd-docs caption-3"><span>Upload a document</span><span>AI analysis</span></div>
-          </div>
-        </div>
-      </a>
-      <div>
-        <p class="tipo title-2">AI platform</p>
-        <h3 class="heading-3">Vindicate</h3>
-        <p class="rubro body-3">AI legislation search (United States)</p>
-        <p class="reto title-2"><b>The problem:</b> finding the right rule among thousands of regulations takes hours. <b>The solution:</b> a legislation database where you ask in plain language and the AI analyzes, answers and cites the source.</p>
-        <ul class="chips caption-1"><li>Legal database</li><li>Plain language search</li><li>AI document analysis</li><li>Answers with sources</li></ul>
-        <a class="btn btn-terracota button-md" href="https://www.getvindicate.com" target="_blank" rel="noopener">View the site<svg class="ico" aria-hidden="true"><use href="#i-flecha"/></svg></a>
-      </div>
-    </article>
 
     <article class="proyecto reveal">
       <a class="vista" href="https://www.crochetparaelalma.com" target="_blank" rel="noopener" aria-label="Open the Crochet para el Alma site in a new tab">
@@ -823,16 +823,16 @@ footer .privacidad{flex-basis:100%;margin-top:var(--s-200);padding-top:var(--s-2
 <!-- ================= HERO ================= -->
 <section class="hero" id="inicio">
   <div class="fondo" aria-hidden="true">
-    <svg viewBox="0 0 300 300" style="right:-64px;top:48px;width:416px;opacity:.09" fill="none" stroke="#244A3B" stroke-linecap="round">
+    <svg viewBox="0 0 300 300" style="right:-64px;top:48px;width:416px;opacity:.09" fill="none" stroke="#1E4B8F" stroke-linecap="round">
       <g transform="translate(150 150)">
         <circle r="128" stroke-width="4"/><circle r="112" stroke-width="2" stroke-dasharray="1 11"/>
         <line x1="0" y1="-112" x2="0" y2="-94" stroke-width="5"/><line x1="112" y1="0" x2="94" y2="0" stroke-width="5"/>
         <line x1="0" y1="112" x2="0" y2="94" stroke-width="5"/><line x1="-112" y1="0" x2="-94" y2="0" stroke-width="5"/>
         <line x1="0" y1="0" x2="-56" y2="-34" stroke-width="9"/><line x1="0" y1="0" x2="52" y2="-78" stroke-width="6"/>
-        <circle r="8" fill="#244A3B" stroke="none"/>
+        <circle r="8" fill="#1E4B8F" stroke="none"/>
       </g>
     </svg>
-    <svg viewBox="0 0 180 140" style="right:34%;bottom:24px;width:192px;opacity:.08" fill="none" stroke="#244A3B" stroke-linecap="round" stroke-width="4">
+    <svg viewBox="0 0 180 140" style="right:34%;bottom:24px;width:192px;opacity:.08" fill="none" stroke="#1E4B8F" stroke-linecap="round" stroke-width="4">
       <line x1="4" y1="132" x2="176" y2="132"/>
       <rect x="14" y="12" width="26" height="120"/><rect x="54" y="38" width="26" height="94"/>
       <rect x="94" y="72" width="26" height="60"/><rect x="134" y="98" width="26" height="34"/>
@@ -841,7 +841,7 @@ footer .privacidad{flex-basis:100%;margin-top:var(--s-200);padding-top:var(--s-2
   </div>
   <div class="wrap">
     <div>
-      <h1 class="heading-1">Usted abrió su negocio para trabajar. <span class="subraya">No para hacer papeleo.<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M6 16 C 70 6, 170 3, 294 11" fill="none" stroke="#D8A18B" stroke-width="9" stroke-linecap="round"/></svg></span></h1>
+      <h1 class="heading-1">Usted abrió su negocio para trabajar. <span class="subraya">No para hacer papeleo.<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M6 16 C 70 6, 170 3, 294 11" fill="none" stroke="#F6C343" stroke-width="9" stroke-linecap="round"/></svg></span></h1>
       <p class="lead">Le hago herramientas simples que le quitan la carga de encima: una página web que le trae clientes, cotizaciones y facturas que se llenan solas, y una agenda que no se desordena.</p>
       <div class="accion">
         <a class="btn btn-verde button-md js-agendar" href="#contacto"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg>Agendar una llamada gratis</a>
@@ -969,86 +969,53 @@ footer .privacidad{flex-basis:100%;margin-top:var(--s-200);padding-top:var(--s-2
   <div class="wrap">
     <div class="cabecera reveal">
       <h2 class="heading-2">Proyectos reales para negocios reales</h2>
-      <p class="title-2">Cada uno empezó con una tarea que le costaba tiempo a alguien. Ábralos y pruébelos.</p>
+      <p class="title-2">Una escuela, un negocio de entregas y una tienda en línea. Ábralos y pruébelos.</p>
     </div>
     <article class="proyecto reveal">
-      <a class="vista" href="https://alcaravea.vercel.app/" target="_blank" rel="noopener" aria-label="Abrir el sitio de Alcaravea en una pestaña nueva">
+      <a class="vista" href="https://dientedeleon.vercel.app/" target="_blank" rel="noopener" aria-label="Abrir el sitio de Diente de León en una pestaña nueva">
         <div class="ventana" aria-hidden="true">
-          <div class="barra"><i></i><i></i><i></i><span class="url caption-4">alcaravea.vercel.app</span></div>
+          <div class="barra"><i></i><i></i><i></i><span class="url caption-4">dientedeleon.vercel.app</span></div>
           <div class="lienzo">
-            <div class="al-head"><b class="heading-6">Menú de la semana</b><span class="caption-3">Pedidos hasta el domingo</span></div>
-            <div class="al-dias caption-3"><div class="caja">LUN<i></i></div><div class="caja">MAR<i></i></div><div class="caja">MIÉ<i></i></div><div class="caja">JUE<i></i></div><div class="caja">VIE<i></i></div></div>
-            <div class="al-form caja">
-              <div class="fila"><span></span><span></span></div>
-              <div class="fila"><span></span></div>
-              <div class="total body-4">Total del pedido <em class="caption-3">Confirmar por WhatsApp</em></div>
-            </div>
+            <div class="dl-hero"><b class="heading-6">Aprender con la cabeza, el corazón y las manos</b><span class="caption-4">Waldorf · Heredia, Costa Rica</span></div>
+            <div class="dl-prog caption-3"><div class="caja"><i class="d1"></i>Kinder</div><div class="caja"><i class="d2"></i>Preescolar</div><div class="caja"><i class="d3"></i>Primaria</div></div>
+            <div class="dl-cta caption-3"><span>Galería</span><em>Agendar visita por WhatsApp</em></div>
           </div>
         </div>
       </a>
       <div>
-        <p class="tipo title-2">Landing page + automatización de pedidos</p>
-        <h3 class="heading-3">Alcaravea</h3>
-        <p class="rubro body-3">Catering de comidas semanales</p>
-        <p class="reto title-2"><b>El reto:</b> los pedidos llegaban por mensajes sueltos y había que sumarlos a mano. <b>La solución:</b> una página con el menú de la semana, planes y un formulario que calcula el total y deja cada pedido registrado.</p>
-        <ul class="chips caption-1"><li>Menú semanal</li><li>Planes y precios</li><li>Formulario con total en vivo</li><li>Pedidos a Google Sheets</li><li>Confirmación por WhatsApp</li></ul>
-        <a class="btn btn-terracota button-md" href="https://alcaravea.vercel.app/" target="_blank" rel="noopener">Ver el sitio<svg class="ico" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+        <p class="tipo title-2">Rediseño de sitio web</p>
+        <h3 class="heading-3">Diente de León</h3>
+        <p class="rubro body-3">Escuela Waldorf, Heredia, Costa Rica</p>
+        <p class="reto title-2"><b>El reto:</b> a las familias les costaba entender qué hace diferente a la escuela y cómo visitarla. <b>La solución:</b> un sitio nuevo que explica la pedagogía Waldorf en palabras sencillas, muestra cada programa y tiene en todas las páginas un botón de WhatsApp para agendar una visita.</p>
+        <ul class="chips caption-1"><li>Rediseño completo</li><li>Pensado para celular</li><li>Programas y filosofía</li><li>Galería de fotos</li><li>Visitas por WhatsApp</li></ul>
+        <a class="btn btn-terracota button-md" href="https://dientedeleon.vercel.app/" target="_blank" rel="noopener">Ver el sitio<svg class="ico" aria-hidden="true"><use href="#i-flecha"/></svg></a>
       </div>
     </article>
 
+
     <article class="proyecto reveal">
-      <a class="vista" href="https://profresco.vercel.app/" target="_blank" rel="noopener" aria-label="Abrir el sitio de ProFresco en una pestaña nueva">
+      <a class="vista" href="https://profrescocr.vercel.app/" target="_blank" rel="noopener" aria-label="Abrir el sitio de ProFresco en una pestaña nueva">
         <div class="ventana" aria-hidden="true">
-          <div class="barra"><i></i><i></i><i></i><span class="url caption-4">profresco.vercel.app</span></div>
+          <div class="barra"><i></i><i></i><i></i><span class="url caption-4">profrescocr.vercel.app</span></div>
           <div class="lienzo">
-            <div class="pf">
-              <div class="pf-side caption-3"><span class="on">Pedidos</span><span>Inventario</span><span>Clientes</span><span>Historial</span></div>
-              <div>
-                <div class="pf-kpis"><div class="caja"><small class="caption-5">Hoy</small><b class="caption-3">Pedidos</b></div><div class="caja"><small class="caption-5">Stock</small><b class="caption-3">Productos</b></div><div class="caja"><small class="caption-5">Base</small><b class="caption-3">Clientes</b></div></div>
-                <div class="pf-tabla caja caption-4">
-                  <div class="caption-3"><span>Cliente</span><span>Entrega</span><span>Estado</span></div>
-                  <div><span>Pedido 1</span><span>Martes</span><em class="ok caption-3">Listo</em></div>
-                  <div><span>Pedido 2</span><span>Martes</span><em class="pen caption-3">Pendiente</em></div>
-                  <div><span>Pedido 3</span><span>Jueves</span><em class="pen caption-3">Pendiente</em></div>
-                </div>
-              </div>
+            <div class="pc-head"><b class="heading-6">ProFresco</b><span class="caption-3">Hacer mi pedido</span></div>
+            <div class="pc-grid caption-3">
+              <div class="caja"><i class="p1"></i>Frutas</div><div class="caja"><i class="p2"></i>Verduras</div><div class="caja"><i class="p3"></i>Huevos</div><div class="caja"><i class="p4"></i>Quesos</div>
             </div>
+            <div class="pc-pedido caja caption-3"><span>Entrega: jueves</span><em>Repetir pedido</em></div>
           </div>
         </div>
       </a>
       <div>
-        <p class="tipo title-2">Landing page + sistema interno de pedidos</p>
+        <p class="tipo title-2">Sitio web + pedidos en línea</p>
         <h3 class="heading-3">ProFresco</h3>
-        <p class="rubro body-3">Distribución de productos frescos</p>
-        <p class="reto title-2"><b>El reto:</b> llevar pedidos, inventario y clientes en lugares distintos. <b>La solución:</b> un sitio bilingüe donde el cliente hace su pedido, y un panel interno donde el negocio ve inventario, historial y clientes en una sola base de datos.</p>
-        <ul class="chips caption-1"><li>Español / inglés</li><li>Formulario de pedidos</li><li>Inventario interno</li><li>Historial de pedidos</li><li>Base de clientes</li></ul>
-        <a class="btn btn-terracota button-md" href="https://profresco.vercel.app/" target="_blank" rel="noopener">Ver el sitio<svg class="ico" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+        <p class="rubro body-3">Entrega de frutas y verduras a hogares y restaurantes</p>
+        <p class="reto title-2"><b>El reto:</b> los pedidos llegaban en mensajes sueltos de WhatsApp y había que pasarlos a mano. <b>La solución:</b> un sitio donde el cliente crea su cuenta, elige productos de un catálogo completo, escoge la fecha de entrega y repite pedidos anteriores con un toque.</p>
+        <ul class="chips caption-1"><li>Cuentas de clientes</li><li>Catálogo de productos</li><li>Pedidos con fecha de entrega</li><li>Repetir pedidos</li><li>Precios para negocios</li></ul>
+        <a class="btn btn-terracota button-md" href="https://profrescocr.vercel.app/" target="_blank" rel="noopener">Ver el sitio<svg class="ico" aria-hidden="true"><use href="#i-flecha"/></svg></a>
       </div>
     </article>
 
-    <article class="proyecto reveal">
-      <a class="vista" href="https://www.getvindicate.com" target="_blank" rel="noopener" aria-label="Abrir el sitio de Vindicate en una pestaña nueva">
-        <div class="ventana" aria-hidden="true">
-          <div class="barra"><i></i><i></i><i></i><span class="url caption-4">getvindicate.com</span></div>
-          <div class="lienzo">
-            <div class="vd-q body-4">¿Qué dice la ley sobre este caso? <em class="caption-3">Buscar</em></div>
-            <div class="vd-a caja">
-              <div class="lin"></div><div class="lin"></div><div class="lin c"></div>
-              <div class="vd-cit caption-3"><span>Ley, art. 12</span><span>Reglamento, §4</span><span>Norma estatal</span></div>
-            </div>
-            <div class="vd-docs caption-3"><span>Subir documento</span><span>Análisis con IA</span></div>
-          </div>
-        </div>
-      </a>
-      <div>
-        <p class="tipo title-2">Plataforma con inteligencia artificial</p>
-        <h3 class="heading-3">Vindicate</h3>
-        <p class="rubro body-3">Consulta de legislación con IA (EE. UU., en inglés)</p>
-        <p class="reto title-2"><b>El reto:</b> encontrar la norma correcta entre miles de regulaciones toma horas. <b>La solución:</b> una base de datos de legislación donde se pregunta en lenguaje normal y la IA analiza, responde y cita la fuente.</p>
-        <ul class="chips caption-1"><li>Base de datos legal</li><li>Búsqueda en lenguaje natural</li><li>Análisis de documentos con IA</li><li>Respuestas con citas</li></ul>
-        <a class="btn btn-terracota button-md" href="https://www.getvindicate.com" target="_blank" rel="noopener">Ver el sitio<svg class="ico" aria-hidden="true"><use href="#i-flecha"/></svg></a>
-      </div>
-    </article>
 
     <article class="proyecto reveal">
       <a class="vista" href="https://www.crochetparaelalma.com" target="_blank" rel="noopener" aria-label="Abrir el sitio de Crochet para el Alma en una pestaña nueva">
